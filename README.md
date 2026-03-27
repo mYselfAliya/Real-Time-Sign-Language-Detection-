@@ -2,25 +2,21 @@
 
 A deep learning-based system that detects and translates sign language gestures into text in real time using YOLO and TensorFlow Object Detection.
 
-## 🚀 Overview
+Overview
 
 This project aims to bridge the communication gap between the deaf and hard-of-hearing community and non-sign language users by recognizing hand gestures and converting them into readable text.
 
 The system leverages deep learning and computer vision techniques for accurate and real-time detection.
 
----
+Features
 
-## ✨ Features
+- Real-time gesture detection using webcam  
+- Image-based sign prediction  
+- High-speed inference using YOLO  
+- Accuracy up to 85–95% for static gestures  
+- Works under multiple lighting conditions  
 
-- 🔴 Real-time gesture detection using webcam  
-- 📸 Image-based sign prediction  
-- ⚡ High-speed inference using YOLO  
-- 🎯 Accuracy up to 85–95% for static gestures  
-- 🌙 Works under multiple lighting conditions  
-
----
-
-## 🧠 Tech Stack
+Tech Stack
 
 - Python  
 - YOLOv5 / YOLOv7  
@@ -29,9 +25,7 @@ The system leverages deep learning and computer vision techniques for accurate a
 - Flask  
 - LabelImg  
 
----
-
-## 📊 Dataset
+Dataset
 
 - Custom dataset collected using laptop camera  
 - Gestures included:
@@ -47,9 +41,7 @@ The system leverages deep learning and computer vision techniques for accurate a
   - Dim lighting  
   - Low lighting  
 
----
-
-## ⚙️ How It Works
+How It Works
 
 1. Data Collection  
 2. Image Annotation (LabelImg)  
@@ -58,9 +50,7 @@ The system leverages deep learning and computer vision techniques for accurate a
 5. Real-time Detection via Webcam  
 6. Output displayed as detected gesture  
 
----
-
-## 📂 Project Structure
+Project Structure
 ├── data/
 ├── yolov5/
 ├── signLanguage/
